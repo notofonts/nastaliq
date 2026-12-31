@@ -2514,7 +2514,7 @@ lookup Connections {
 	sub @to.JEEMm' [@JEEMm hah-ar.fina  meem-ar.fina] by @to.JEEMm.alt; 
 	sub @to.REHf' [reh-ar.fina] by @to.REHf.alt;
 	sub @to.SADm' [@SADi.m sad-ar.fina @TAHi.m tah-ar.fina] by @to.SADm.alt;
-	sub @to.FEHm' [@FEHm fehDotless-ar.fina] by @to.FEHm.alt;
+	sub @to.FEHm' [@FEHm fehDotless-ar.fina yehRohingya-ar.fina] by @to.FEHm.alt;
 	sub @to.AINm' [@AINm ain-ar.fina] by @to.AINm.alt;
     sub @to.SEENm' [@SEENm seen-ar.fina] by @to.SEENm.alt;
 	sub @to.KAFm' [@KAFm kaf-ar.fina] by @to.KAFm.alt; 
